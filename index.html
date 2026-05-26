@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title> Quiz App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="quiz-container">
+        <h1>Quiz App</h1>
+
+        <h2 id="question">Starting the game... The AI is thinking of your first question! 🤖</h2>
+
+        <div id="answer-buttons"></div>
+
+        <button id="next-btn" style="display: none;">Next Question</button>
+    </div>
+
+    <script type="importmap">
+      {
+        "imports": {
+          "@google/genai": "https://esm.run/@google/genai"
+        }
+      }
+    </script>
+    
+    <script type="module" src="script.js"></script>
+</body>
+</html>
